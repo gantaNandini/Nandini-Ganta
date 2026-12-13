@@ -21,14 +21,18 @@
     });
   }
 
-  /* ---------- Technical Arsenal: clone the list for a seamless loop ---------- */
+  /* ---------- Certifications: show the first six, reveal the rest on request ---------- */
   (function () {
-    var list = $('#tech-list');
-    if (!list) return;
-    var copy = list.cloneNode(true);
-    copy.removeAttribute('id');
-    copy.setAttribute('aria-hidden', 'true');
-    list.parentNode.appendChild(copy);
+    var list = $('#cert-list'), btn = $('#cert-toggle');
+    if (!list || !btn) return;
+    var total = $$('.cert', list).length;
+    btn.hidden = false;
+    btn.textContent = 'Show all ' + total + ' certifications';
+    btn.addEventListener('click', function () {
+      var open = list.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Show fewer' : 'Show all ' + total + ' certifications';
+    });
   })();
 
   /* ---------- Reveal on scroll, with staggered grids ---------- */
