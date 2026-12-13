@@ -5,11 +5,12 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## What is in it
 
-- Starfield hero with constellations that follow the cursor, glowing avatar ring, typed role line
-- Sections: Who Am I, What I Do, Technical Arsenal (scrolling tech strip), Learning Journey, Experience, Proof of Expertise (certificates), Things I've Built (projects), contact form
+- Intro with a clear summary, status badge, call-to-action buttons, social links and a key-stats bar, over an animated starfield
+- Sections in reading order: About, Projects (with screenshots), Experience, Skills (grouped), Education, Certifications and achievements, Contact
 - A live ATS score calculator inside the AI Resume Analyzer project card
-- Scroll reveals, scroll-driven experience timeline, floating back-to-top button
-- Respects `prefers-reduced-motion`
+- Certifications show the first six, with a button to reveal the rest
+- Social share card (`assets/og.jpg`) so links preview well on LinkedIn and chat apps
+- Responsive from phone to desktop; respects `prefers-reduced-motion`
 
 ## Structure
 
@@ -17,16 +18,18 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 index.html                       page content
 css/style.css                    all styles
 js/main.js                       animations and interactions
-assets/Nandini_Ganta_Resume.pdf  the "View Resume" download
-assets/profile.jpg               (optional) your photo for the hero circle
-assets/portrait.jpg              (optional) your photo for the Who Am I card
+assets/Nandini_Ganta_Resume.pdf  the "Resume" download
+assets/profile.jpg               photo in the intro circle
+assets/portrait.jpg              photo in the About section
+assets/projects/energy.jpg       screenshot of the EnergyIQ app
+assets/og.jpg                    link preview image
 favicon.svg
 .nojekyll
 ```
 
-## Add your photo
+## Photos
 
-Drop square or portrait photos at `assets/profile.jpg` and `assets/portrait.jpg`.
+Replace `assets/profile.jpg` (square) and `assets/portrait.jpg` (portrait) to change the photos.
 Until they exist the site shows your initials instead.
 
 ## Run locally
