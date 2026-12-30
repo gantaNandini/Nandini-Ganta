@@ -10,24 +10,26 @@
     />
     <meta property="og:title" content="Nandini Ganta | AI &amp; Software Developer" />
     <meta property="og:image" content="https://gantanandini.github.io/Nandini-Ganta/assets/portrait.jpg" />
-    <link rel="icon" href="favicon.svg" />
+    <link rel="icon" href="favicon.svg?sky1" />
     <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/style.css?v=ng3" />
-    <script defer src="js/main.js?v=ng3"></script>
+    <link rel="stylesheet" href="css/style.css?v=sky1" />
+    <script defer src="js/main.js?v=sky1"></script>
   </head>
   <body>
     <header>
+      <div class="progress"></div>
       <div class="wrap bar">
         <a href="#home" class="brand">
-          <img src="favicon.svg" alt="" width="38" height="38" />
+          <img src="favicon.svg?sky1" alt="" width="38" height="38" />
           Nandini Ganta
         </a>
         <nav id="nav" aria-label="Main">
+          <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
-          <a href="#certifications">Credentials</a>
+          <a href="#certifications">Certifications</a>
         </nav>
         <div class="tools">
           <button id="theme" aria-label="Use light theme">
@@ -53,73 +55,79 @@
     </header>
     <main>
       <section id="home">
-        <div class="hero wrap">
-          <div class="intro">
-            <div class="availability">
-              <i></i>
-              Open to internships &amp; full-time roles
-            </div>
-            <h1>
-              Nandini
-              <span>Ganta.</span>
-            </h1>
-            <p class="role">AI &amp; Software Developer</p>
-            <p class="bio">
-              I build AI applications and web tools, from a leadership coach that remembers goals to a
-              dashboard that predicts energy use.
-            </p>
-            <div class="actions">
-              <a class="btn" href="#projects">
-                View projects
-                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M12 3v18m-7-7 7 7 7-7" />
-                </svg>
-              </a>
-              <a class="btn outline" href="assets/Nandini_Ganta_Resume.pdf" target="_blank" rel="noopener">
-                View résumé
-                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-                </svg>
-              </a>
-            </div>
-          </div>
-          <figure>
-            <svg class="wave" viewBox="0 0 1100 720" aria-hidden="true" fill="none">
-              <defs>
-                <linearGradient id="silk">
-                  <stop stop-color="#7394ff" stop-opacity="0" />
-                  <stop offset=".23" stop-color="#739cff" />
-                  <stop offset=".6" stop-color="#3354fa" />
-                  <stop offset=".82" stop-color="#91aaff" />
-                  <stop offset="1" stop-color="#818eff" stop-opacity=".2" />
-                </linearGradient>
-              </defs>
-              <g stroke="url(#silk)"></g>
-            </svg>
-            <div class="portrait">
-              <img src="assets/portrait.jpg" alt="Nandini Ganta" fetchpriority="high" />
-            </div>
-            <figcaption>
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M12 22Q4 13 4 9a8 8 0 1 1 16 0q0 4-8 13M12 6a3 3 0 1 0 .01 0" />
-              </svg>
-              Visakhapatnam, India
-            </figcaption>
-          </figure>
+        <div class="sky" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
         </div>
-        <div class="strip wrap">
-          <div class="school">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M2 9l10-5 10 5-10 5zM6 12v5q6 5 12 0v-5M22 9v8" />
-            </svg>
-            <span>
-              ANITS
-              <b>·</b>
-              B.Tech CSE (AI &amp; ML)
-              <b>·</b>
-              Class of 2027
-            </span>
+        <div class="ridge" aria-hidden="true"></div>
+        <div class="identity">
+          <div class="orbit">
+            <img alt="Nandini Ganta" src="assets/portrait.jpg" fetchpriority="high" />
+            <i></i>
           </div>
+          <div class="hello">
+            <span lang="te">నమస్కారం</span>
+            , I’m
+          </div>
+          <h1>
+            Nandini
+            <i>Ganta</i>
+          </h1>
+          <p class="role">
+            <span>AI Engineer</span>
+            <b>✦</b>
+            <span>Software Developer</span>
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn">
+              Explore projects
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12H19M13 6L19 12 13 18" />
+              </svg>
+            </a>
+            <a href="assets/Nandini_Ganta_Resume.pdf" class="btn outline" target="_blank" rel="noopener">
+              View résumé
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M5 5H19V19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="base wrap">
+          <span>Visakhapatnam, India</span>
+          <a href="#about" aria-label="Scroll to about">
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 4V20M6 14 12 20 18 14" />
+            </svg>
+          </a>
+          <span>Class of 2027</span>
+        </div>
+      </section>
+      <section class="block wrap split" id="about">
+        <div>
+          <div class="heading">
+            <div class="label">Introduction</div>
+            <h2>
+              About
+              <i>me</i>
+            </h2>
+          </div>
+          <div class="available">
+            <b></b>
+            Open to internships and full-time roles
+          </div>
+        </div>
+        <div>
+          <p class="lead">
+            I’m a computer science student at ANITS, specializing in AI and machine learning. I graduate in
+            2027.
+          </p>
+          <p>
+            I like building software that helps people make decisions. At 1storder.ai, I built a coaching
+            assistant that remembers a leader’s goals between sessions. In LandChain Secure, I explored how
+            buyers could verify a property transfer while keeping documents private.
+          </p>
           <div class="inline">
             <a href="https://github.com/gantaNandini">
               GitHub
@@ -142,53 +150,116 @@
           </div>
         </div>
       </section>
-      <section id="projects" class="wrap block">
-        <div class="line">
+      <section class="block wrap" id="projects">
+        <aside>
           <div class="heading">
-            <div class="label">Portfolio</div>
-            <h2>Selected projects</h2>
+            <div class="label">Selected work</div>
+            <h2>
+              Featured
+              <i>projects</i>
+            </h2>
           </div>
-          <a class="textlink" href="https://github.com/gantaNandini?tab=repositories">
-            All on GitHub
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></svg>
+          <div class="index">
+            <a href="#work-1">
+              <small>01</small>
+              LandChain Secure
+            </a>
+            <a href="#work-2">
+              <small>02</small>
+              Twiggy Genie
+            </a>
+            <a href="#work-31">
+              <small>03</small>
+              Energy prediction dashboard
+            </a>
+            <a href="#work-17">
+              <small>04</small>
+              AI Resume Analyzer
+            </a>
+            <a href="#work-4">
+              <small>05</small>
+              Pythagoras LMS
+            </a>
+          </div>
+          <a class="btn more" href="projects.html">
+            More projects
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 12H19M13 6L19 12 13 18" />
+            </svg>
           </a>
-        </div>
-        <div class="projects">
-          <article>
-            <div class="cover"><img src="assets/projects/twiggy.jpg" loading="lazy" alt="" /></div>
-            <div>
-              <h3>Twiggy Genie</h3>
+        </aside>
+        <div class="showcase">
+          <article class="work" id="work-1">
+            <div class="art">
+              <img src="assets/projects/land.jpg" alt="" loading="lazy" />
+              <span class="seal">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 2 3 6V11Q3 18 12 22Q21 18 21 11V6ZM8 12l3 3 5-6" />
+                </svg>
+                LandChain Secure
+              </span>
+            </div>
+            <div class="copy">
+              <div class="label">01 &nbsp; / &nbsp; Blockchain · Security</div>
+              <h3>LandChain Secure</h3>
               <p>
-                For India AI Open Round 2, I built a food ordering demo. Users can search 3,000 dishes
-                across six cities and simulate a delivery, all through chat.
+                A land registration prototype that keeps property documents encrypted. The seller, buyer and
+                inspector must each sign before the transfer can be recorded on a blockchain.
               </p>
+              <small>Demo only. No real payments or legal title transfers.</small>
               <div>
-                <em>MCP</em>
-                <em>Conversational AI</em>
+                <em>JavaScript</em>
+                <em>Node.js</em>
+                <em>Digital signatures</em>
               </div>
               <div class="inline">
-                <a href="https://github.com/gantaNandini/twiggy-genie">
+                <a href="https://github.com/gantaNandini/landchain-secure.">
+                  View on GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                    <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
-                  GitHub
-                </a>
-                <a href="https://twiggy-genie-liard.vercel.app">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-                  </svg>
-                  Live demo
                 </a>
               </div>
             </div>
           </article>
-          <article>
-            <div class="cover"><img src="assets/projects/energy.jpg" loading="lazy" alt="" /></div>
-            <div>
-              <h3>Energy Prediction Dashboard</h3>
+          <article class="work" id="work-2">
+            <div class="art"><img src="assets/projects/twiggy.jpg" alt="" loading="lazy" /></div>
+            <div class="copy">
+              <div class="label">02 &nbsp; / &nbsp; Conversational AI</div>
+              <h3>Twiggy Genie</h3>
+              <p>
+                A food ordering agent for India AI Open Round 2. Web chat and MCP clients share 11 tools for
+                finding dishes, managing a cart and tracking a simulated delivery across six cities.
+              </p>
+              <div>
+                <em>Python</em>
+                <em>MCP</em>
+                <em>AI agents</em>
+              </div>
+              <div class="inline">
+                <a href="https://github.com/gantaNandini/twiggy-genie">
+                  View on GitHub
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 19 19 5M5 5H19V19" />
+                  </svg>
+                </a>
+                <a href="https://twiggy-genie-liard.vercel.app">
+                  Live demo
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 19 19 5M5 5H19V19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="work" id="work-31">
+            <div class="art"><img src="assets/projects/energy.jpg" alt="" loading="lazy" /></div>
+            <div class="copy">
+              <div class="label">03 &nbsp; / &nbsp; Machine learning</div>
+              <h3>Energy prediction dashboard</h3>
               <p>
                 Our four-person hackathon team used eight building features to predict heating and cooling
-                loads. Designers can compare estimates before construction.
+                loads, so designers could compare energy forecasts before construction.
               </p>
               <div>
                 <em>Scikit-learn</em>
@@ -197,21 +268,22 @@
               </div>
               <div class="inline">
                 <a href="https://github.com/gantaNandini/Energy-Consumption-Prediction">
+                  View on GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                    <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
-                  GitHub
                 </a>
               </div>
             </div>
           </article>
-          <article>
-            <div class="cover"><img src="assets/projects/match.svg" loading="lazy" alt="" /></div>
-            <div>
+          <article class="work" id="work-17">
+            <div class="art"><img src="assets/projects/match.svg" alt="" loading="lazy" /></div>
+            <div class="copy">
+              <div class="label">04 &nbsp; / &nbsp; Natural language processing</div>
               <h3>AI Resume Analyzer</h3>
               <p>
-                I combined semantic similarity with keyword matching to compare résumés with job
-                descriptions. The report identifies missing skills and suggests edits for each section.
+                Combines semantic similarity and keyword matching to compare a résumé with a job
+                description, identify missing skills and suggest edits for individual sections.
               </p>
               <div>
                 <em>FastAPI</em>
@@ -220,43 +292,135 @@
               </div>
               <div class="inline">
                 <a href="https://github.com/gantaNandini/AI-Resume-Analyzer">
+                  View on GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                    <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
-                  GitHub
                 </a>
               </div>
             </div>
           </article>
-          <article>
-            <div class="cover"><img src="assets/projects/courses.svg" loading="lazy" alt="" /></div>
-            <div>
+          <article class="work" id="work-4">
+            <div class="art"><img src="assets/projects/courses.svg" alt="" loading="lazy" /></div>
+            <div class="copy">
+              <div class="label">05 &nbsp; / &nbsp; Full-stack development</div>
               <h3>Pythagoras LMS</h3>
               <p>
-                I built a course platform for a training client with video lessons, payments and an admin
-                panel. Students unlock each new lesson by scoring at least 80% on a quiz.
+                I built a training platform with video lessons, payments and an admin panel. Students unlock
+                each lesson by passing the previous quiz with a score of at least 80%.
               </p>
               <div>
-                <em>Web development</em>
-                <em>Access control</em>
+                <em>TypeScript</em>
+                <em>Next.js</em>
+                <em>PostgreSQL</em>
               </div>
               <div class="inline">
                 <a href="https://github.com/gantaNandini/fea-training0">
+                  View on GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                    <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
-                  GitHub
                 </a>
               </div>
             </div>
           </article>
+        </div>
+        <a class="btn more" href="projects.html">
+          More projects
+          <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 12H19M13 6L19 12 13 18" />
+          </svg>
+        </a>
+      </section>
+      <section id="skills" class="block">
+        <div class="wrap sectionline">
+          <div class="heading">
+            <div class="label">My toolkit</div>
+            <h2>
+              Technical
+              <i>skills</i>
+            </h2>
+          </div>
+          <button class="textlink" id="expand" aria-expanded="false">
+            View all skills
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 12H19M13 6L19 12 13 18" />
+            </svg>
+          </button>
+        </div>
+        <div class="rail">
+          <div class="track">
+            <div class="skill">
+              <img src="assets/skills/python.svg" alt="" loading="lazy" />
+              <b>Python</b>
+              <small>Programming</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/java.svg" alt="" loading="lazy" />
+              <b>Java</b>
+              <small>Programming</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/postgresql.svg" alt="" loading="lazy" />
+              <b>PostgreSQL</b>
+              <small>SQL database</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/react.svg" alt="" loading="lazy" />
+              <b>React</b>
+              <small>Frontend</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/fastapi.svg" alt="" loading="lazy" />
+              <b>FastAPI</b>
+              <small>API development</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/flask.svg" alt="" loading="lazy" />
+              <b>Flask</b>
+              <small>Backend</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/scikitlearn.svg" alt="" loading="lazy" />
+              <b>Scikit-learn</b>
+              <small>Machine learning</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/pandas.svg" alt="" loading="lazy" />
+              <b>Pandas</b>
+              <small>Data analysis</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/docker.svg" alt="" loading="lazy" />
+              <b>Docker</b>
+              <small>Containers</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/git.svg" alt="" loading="lazy" />
+              <b>Git</b>
+              <small>Version control</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/javascript.svg" alt="" loading="lazy" />
+              <b>JavaScript</b>
+              <small>Web development</small>
+            </div>
+            <div class="skill">
+              <img src="assets/skills/mongodb.svg" alt="" loading="lazy" />
+              <b>MongoDB</b>
+              <small>NoSQL database</small>
+            </div>
+          </div>
         </div>
       </section>
       <section id="experience" class="wrap block split">
         <div>
           <div class="heading">
             <div class="label">Career</div>
-            <h2>Experience</h2>
+            <h2>
+              My
+              <i>experience</i>
+            </h2>
           </div>
           <div class="highlight">
             <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
@@ -334,84 +498,13 @@
           </details>
         </div>
       </section>
-      <section id="skills" class="wrap block split">
-        <div class="heading">
-          <div class="label">Toolkit</div>
-          <h2>Technical skills</h2>
-        </div>
-        <div>
-          <p class="lead">
-            I use Python and SQL to work with data, build APIs with FastAPI and Flask, and bring those tools
-            to the web with React.
-          </p>
-          <div class="grid">
-            <div class="skill">
-              <img src="assets/skills/python.svg" alt="" loading="lazy" />
-              <b>Python</b>
-              <small>Programming</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/java.svg" alt="" loading="lazy" />
-              <b>Java</b>
-              <small>Programming</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/postgresql.svg" alt="" loading="lazy" />
-              <b>PostgreSQL</b>
-              <small>SQL database</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/react.svg" alt="" loading="lazy" />
-              <b>React</b>
-              <small>Frontend</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/fastapi.svg" alt="" loading="lazy" />
-              <b>FastAPI</b>
-              <small>API development</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/flask.svg" alt="" loading="lazy" />
-              <b>Flask</b>
-              <small>Backend</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/scikitlearn.svg" alt="" loading="lazy" />
-              <b>Scikit-learn</b>
-              <small>Machine learning</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/pandas.svg" alt="" loading="lazy" />
-              <b>Pandas</b>
-              <small>Data analysis</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/docker.svg" alt="" loading="lazy" />
-              <b>Docker</b>
-              <small>Containers</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/git.svg" alt="" loading="lazy" />
-              <b>Git</b>
-              <small>Version control</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/javascript.svg" alt="" loading="lazy" />
-              <b>JavaScript</b>
-              <small>Web development</small>
-            </div>
-            <div class="skill">
-              <img src="assets/skills/mongodb.svg" alt="" loading="lazy" />
-              <b>MongoDB</b>
-              <small>NoSQL database</small>
-            </div>
-          </div>
-        </div>
-      </section>
       <section id="education" class="wrap block split">
         <div class="heading">
           <div class="label">Background</div>
-          <h2>Education</h2>
+          <h2>
+            My
+            <i>education</i>
+          </h2>
         </div>
         <div class="pair">
           <article>
@@ -460,7 +553,10 @@
       <section id="certifications" class="wrap block">
         <div class="heading">
           <div class="label">Learning</div>
-          <h2>Credentials &amp; activities</h2>
+          <h2>
+            Certifications
+            <i>&amp; activities</i>
+          </h2>
         </div>
         <div class="featured">
           <article>
@@ -796,9 +892,12 @@
         </div>
       </section>
     </main>
+    <a class="return" aria-label="Back to top" href="#home">
+      <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3M5 10 12 3 19 10" /></svg>
+    </a>
     <footer class="wrap">
       <a href="#home" class="brand">
-        <img src="favicon.svg" alt="" width="38" height="38" />
+        <img src="favicon.svg?sky1" alt="" width="38" height="38" />
         Nandini Ganta
       </a>
       <div class="inline">

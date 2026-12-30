@@ -1,11 +1,11 @@
 # Nandini Ganta
 
-[Portfolio](https://gantanandini.github.io/Nandini-Ganta/) published from the root of main with GitHub Pages.
+[Portfolio](https://gantanandini.github.io/Nandini-Ganta/) and [project archive](https://gantanandini.github.io/Nandini-Ganta/projects.html). Hosted from the root of main with GitHub Pages.
 
-Use `python -m http.server 8080` and open http://localhost:8080. No build step is required.
+Run `python -m http.server 8080` in this directory. No build step or API keys are needed.
 
-- Edit experience, education, project links and credentials in index.html.
-- css/style.css controls the layout, theme and reduced-motion settings.
-- js/main.js draws the wave and manages the menu, theme and contact form. The form opens a draft in the visitor’s email app or copies a message to their clipboard. The website does not collect submissions.
-- Use a phone-free public résumé and check credentials for personal information before publishing.
-- Inter and Manrope are locally hosted under the SIL Open Font License. Devicon technology icons are distributed under the MIT license. Licenses accompany the assets.
+- Edit featured projects, credentials, experience and education in index.html. Keep the project index links matched to article IDs.
+- projects.html contains a curated snapshot of public GitHub repositories. Add a new .repo link there for each new public project, with category and search keywords. The search runs locally.
+- The contact form opens a draft in the visitor’s email app or copies the message. It does not store submissions.
+- Use a phone-free public résumé. Keep internship letters private.
+- The layered landscape and animations use CSS and js/main.js with reduced-motion support. The land photo comes from LandChain Secure (Unsplash photo-1500382017468-9049fed747ef). Inter, Manrope, Noto Sans Telugu and DM Serif Display are licensed under the SIL OFL. Devicon uses the MIT license. See the asset directories for licenses.
