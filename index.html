@@ -11,23 +11,23 @@
     <meta property="og:title" content="Nandini Ganta | AI &amp; Software Developer" />
     <meta property="og:image" content="https://gantanandini.github.io/Nandini-Ganta/assets/portrait.jpg" />
     <link rel="icon" href="favicon.svg" />
-    <link rel="preload" href="assets/fonts/orbitron700.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/style.css?v=space1" />
-    <script defer src="js/main.js?v=space1"></script>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css?v=ng3" />
+    <script defer src="js/main.js?v=ng3"></script>
   </head>
   <body>
     <header>
       <div class="wrap bar">
-        <a class="brand" href="#home">Nandini Ganta</a>
+        <a href="#home" class="brand">
+          <img src="favicon.svg" alt="" width="38" height="38" />
+          Nandini Ganta
+        </a>
         <nav id="nav" aria-label="Main">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
-          <a href="#experience">Experience</a>
-          <a href="#certifications">Certifications</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="#certifications">Credentials</a>
         </nav>
         <div class="tools">
           <button id="theme" aria-label="Use light theme">
@@ -39,97 +39,312 @@
               <path d="M21 13A9 9 0 0 1 11 3a9.2 9.2 0 1 0 10 10" />
             </svg>
           </button>
-          <a class="btn hot" href="assets/Nandini_Ganta_Resume.pdf" target="_blank" rel="noopener">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M12 2a7 7 0 1 0 .01 0M8 15l-1 7 5-3 5 3-1-7" />
-            </svg>
-            <span>View Resume</span>
+          <a class="btn talk" href="#contact">
+            Let's talk
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></svg>
           </a>
-          <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+          <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
           </button>
         </div>
       </div>
     </header>
     <main>
       <section id="home">
-        <canvas aria-hidden="true"></canvas>
-        <div class="intro">
-          <div class="halo"><img fetchpriority="high" src="assets/portrait.jpg" alt="Nandini Ganta" /></div>
-          <div class="hello">
-            <span lang="te">నమస్కారం</span>
-            , I'm
+        <div class="hero wrap">
+          <div class="intro">
+            <div class="availability">
+              <i></i>
+              Open to internships &amp; full-time roles
+            </div>
+            <h1>
+              Nandini
+              <span>Ganta.</span>
+            </h1>
+            <p class="role">AI &amp; Software Developer</p>
+            <p class="bio">
+              I build AI applications and web tools, from a leadership coach that remembers goals to a
+              dashboard that predicts energy use.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#projects">
+                View projects
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3v18m-7-7 7 7 7-7" />
+                </svg>
+              </a>
+              <a class="btn outline" href="assets/Nandini_Ganta_Resume.pdf" target="_blank" rel="noopener">
+                View résumé
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
+                </svg>
+              </a>
+            </div>
           </div>
-          <h1>Nandini Ganta</h1>
-          <p class="role">AI &amp; ML Developer</p>
-          <div class="actions">
-            <a class="btn" href="#projects">
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path
-                  d="M14 6c3-3 6-3 8-3 0 3-1 6-3 9l-6 6-7-7z M6 11H2l4-4 6 1 M13 18v4l4-4-1-4 M8 17l-4 4 M6 15l-4 4 M10 19l-3 3 M17 7a1.5 1.5 0 1 0 .01 0"
-                />
-              </svg>
-              Explore My Work
-            </a>
-            <a class="btn ghost" href="#contact">
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M2 5h20v14H2z M2 6l10 7 10-7" />
-              </svg>
-              Let's Connect
-            </a>
-          </div>
-        </div>
-        <div class="horizon" aria-hidden="true"></div>
-      </section>
-      <section id="about">
-        <div class="heading"><h2>Who I Am</h2></div>
-        <div class="about wrap">
-          <div class="photo"><img src="assets/portrait.jpg" alt="Nandini in a blazer" loading="lazy" /></div>
-          <div>
-            <span class="location">
+          <figure>
+            <svg class="wave" viewBox="0 0 1100 720" aria-hidden="true" fill="none">
+              <defs>
+                <linearGradient id="silk">
+                  <stop stop-color="#7394ff" stop-opacity="0" />
+                  <stop offset=".23" stop-color="#739cff" />
+                  <stop offset=".6" stop-color="#3354fa" />
+                  <stop offset=".82" stop-color="#91aaff" />
+                  <stop offset="1" stop-color="#818eff" stop-opacity=".2" />
+                </linearGradient>
+              </defs>
+              <g stroke="url(#silk)"></g>
+            </svg>
+            <div class="portrait">
+              <img src="assets/portrait.jpg" alt="Nandini Ganta" fetchpriority="high" />
+            </div>
+            <figcaption>
               <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                 <path d="M12 22Q4 13 4 9a8 8 0 1 1 16 0q0 4-8 13M12 6a3 3 0 1 0 .01 0" />
               </svg>
               Visakhapatnam, India
+            </figcaption>
+          </figure>
+        </div>
+        <div class="strip wrap">
+          <div class="school">
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M2 9l10-5 10 5-10 5zM6 12v5q6 5 12 0v-5M22 9v8" />
+            </svg>
+            <span>
+              ANITS
+              <b>·</b>
+              B.Tech CSE (AI &amp; ML)
+              <b>·</b>
+              Class of 2027
             </span>
-            <p>
-              I’m a computer science student at ANITS, specializing in AI and machine learning. I graduate in
-              2027 and I’m looking for internships and full-time roles in AI engineering and software
-              development.
-            </p>
-            <p>
-              At 1storder.ai, I built a coaching assistant that remembers a leader’s goals between sessions. I
-              also designed a way to check whether its advice was useful, grounded in the training material
-              and safe to share.
-            </p>
-            <p class="award">
+          </div>
+          <div class="inline">
+            <a href="https://github.com/gantaNandini">
+              GitHub
               <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M12 2a7 7 0 1 0 .01 0M8 15l-1 7 5-3 5 3-1-7" />
+                <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
               </svg>
-              <span>
-                <b>Amazon ML Summer School 2026</b>
-                <br />
-                Shortlisted among the top 3,000 applicants across India.
-              </span>
-            </p>
-            <div class="actions">
-              <a class="btn" download href="assets/Nandini_Ganta_Resume.pdf">
-                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6" />
-                </svg>
-                Download Resume
-              </a>
-            </div>
+            </a>
+            <a href="https://www.linkedin.com/in/nandiniganta/">
+              LinkedIn
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
+              </svg>
+            </a>
+            <a href="https://leetcode.com/u/Nandiniganta18/">
+              LeetCode
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
-      <section id="skills">
-        <div class="heading">
-          <h2>Technical Skills</h2>
-          <p>Tools I use for machine learning, web development and data analysis</p>
+      <section id="projects" class="wrap block">
+        <div class="line">
+          <div class="heading">
+            <div class="label">Portfolio</div>
+            <h2>Selected projects</h2>
+          </div>
+          <a class="textlink" href="https://github.com/gantaNandini?tab=repositories">
+            All on GitHub
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></svg>
+          </a>
         </div>
-        <div class="rail">
-          <div class="track">
+        <div class="projects">
+          <article>
+            <div class="cover"><img src="assets/projects/twiggy.jpg" loading="lazy" alt="" /></div>
+            <div>
+              <h3>Twiggy Genie</h3>
+              <p>
+                For India AI Open Round 2, I built a food ordering demo. Users can search 3,000 dishes
+                across six cities and simulate a delivery, all through chat.
+              </p>
+              <div>
+                <em>MCP</em>
+                <em>Conversational AI</em>
+              </div>
+              <div class="inline">
+                <a href="https://github.com/gantaNandini/twiggy-genie">
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                  </svg>
+                  GitHub
+                </a>
+                <a href="https://twiggy-genie-liard.vercel.app">
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
+                  </svg>
+                  Live demo
+                </a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div class="cover"><img src="assets/projects/energy.jpg" loading="lazy" alt="" /></div>
+            <div>
+              <h3>Energy Prediction Dashboard</h3>
+              <p>
+                Our four-person hackathon team used eight building features to predict heating and cooling
+                loads. Designers can compare estimates before construction.
+              </p>
+              <div>
+                <em>Scikit-learn</em>
+                <em>Flask</em>
+                <em>Python</em>
+              </div>
+              <div class="inline">
+                <a href="https://github.com/gantaNandini/Energy-Consumption-Prediction">
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div class="cover"><img src="assets/projects/match.svg" loading="lazy" alt="" /></div>
+            <div>
+              <h3>AI Resume Analyzer</h3>
+              <p>
+                I combined semantic similarity with keyword matching to compare résumés with job
+                descriptions. The report identifies missing skills and suggests edits for each section.
+              </p>
+              <div>
+                <em>FastAPI</em>
+                <em>React</em>
+                <em>NLP</em>
+              </div>
+              <div class="inline">
+                <a href="https://github.com/gantaNandini/AI-Resume-Analyzer">
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div class="cover"><img src="assets/projects/courses.svg" loading="lazy" alt="" /></div>
+            <div>
+              <h3>Pythagoras LMS</h3>
+              <p>
+                I built a course platform for a training client with video lessons, payments and an admin
+                panel. Students unlock each new lesson by scoring at least 80% on a quiz.
+              </p>
+              <div>
+                <em>Web development</em>
+                <em>Access control</em>
+              </div>
+              <div class="inline">
+                <a href="https://github.com/gantaNandini/fea-training0">
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="experience" class="wrap block split">
+        <div>
+          <div class="heading">
+            <div class="label">Career</div>
+            <h2>Experience</h2>
+          </div>
+          <div class="highlight">
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 2a7 7 0 1 0 .01 0M8 15l-1 7 5-3 5 3-1-7" />
+            </svg>
+            <b>Amazon ML Summer School 2026</b>
+            <p>Shortlisted among the top 3,000 applicants across India.</p>
+          </div>
+        </div>
+        <div class="roles">
+          <details open>
+            <summary>
+              <span>
+                <b>AI Engineering Intern</b>
+                <small>1storder.ai</small>
+              </span>
+              <time>May – July 2026</time>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
+            <p>
+              I independently designed and delivered AI Coach for Leadership at 1storder.ai. I built the
+              retrieval pipeline and session memory so users could revisit goals across conversations. I
+              also created a rubric to assess response quality and safety.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>
+                <b>Software Development Intern</b>
+                <small>Pythagoras Engineering Software</small>
+              </span>
+              <time>2026</time>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
+            <p>
+              I built and deployed a learning platform, then shipped new courses and updates in response to
+              client feedback.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>
+                <b>AI &amp; ML Intern</b>
+                <small>Edunet Foundation</small>
+              </span>
+              <time>June – July 2025</time>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
+            <p>
+              Through AICTE and IBM SkillsBuild, I prepared datasets, selected features and compared model
+              configurations using Python and Scikit-learn.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>
+                <b>Cybersecurity Intern</b>
+                <small>Cyberthreya</small>
+              </span>
+              <time>July 2025</time>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
+            <p>I trained for the role of a security operations center analyst.</p>
+          </details>
+          <details>
+            <summary>
+              <span>
+                <b>Intern</b>
+                <small>Tanasvi Technologies</small>
+              </span>
+              <time>Completed May 2024</time>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
+            <p>I completed a six-month internship in Visakhapatnam and contributed to team projects.</p>
+          </details>
+        </div>
+      </section>
+      <section id="skills" class="wrap block split">
+        <div class="heading">
+          <div class="label">Toolkit</div>
+          <h2>Technical skills</h2>
+        </div>
+        <div>
+          <p class="lead">
+            I use Python and SQL to work with data, build APIs with FastAPI and Flask, and bring those tools
+            to the web with React.
+          </p>
+          <div class="grid">
             <div class="skill">
               <img src="assets/skills/python.svg" alt="" loading="lazy" />
               <b>Python</b>
@@ -192,11 +407,13 @@
             </div>
           </div>
         </div>
-        <button id="expand" class="btn" aria-expanded="false">View All Skills</button>
       </section>
-      <section id="education">
-        <div class="heading"><h2>Education</h2></div>
-        <div class="wrap pair">
+      <section id="education" class="wrap block split">
+        <div class="heading">
+          <div class="label">Background</div>
+          <h2>Education</h2>
+        </div>
+        <div class="pair">
           <article>
             <div class="meta">
               <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
@@ -225,82 +442,27 @@
               <b>CGPA 8.86</b>
             </div>
           </article>
+          <article>
+            <div class="meta">Completed</div>
+            <h3>ICSE · Class 10</h3>
+            <p>
+              Fort Catholic Girls School
+              <br />
+              Visakhapatnam, Andhra Pradesh
+            </p>
+            <div class="dates">
+              Class of 2021
+              <b>Grade A</b>
+            </div>
+          </article>
         </div>
       </section>
-      <section id="experience">
+      <section id="certifications" class="wrap block">
         <div class="heading">
-          <h2>Experience</h2>
-          <p>Internships in AI, software development and cybersecurity</p>
+          <div class="label">Learning</div>
+          <h2>Credentials &amp; activities</h2>
         </div>
-        <div class="timeline wrap">
-          <div class="row">
-            <strong>
-              1storder.ai
-              <small>May – July 2026</small>
-            </strong>
-            <div>
-              <h3>AI Engineering Intern</h3>
-              <p>
-                I independently designed and delivered AI Coach for Leadership. I built a retrieval pipeline
-                for coaching resources, added session memory to track goals, and created a scoring rubric to
-                evaluate response quality and safety.
-              </p>
-            </div>
-          </div>
-          <div class="row">
-            <strong>
-              Pythagoras Engineering Software
-              <small>2026</small>
-            </strong>
-            <div>
-              <h3>Software Development Intern</h3>
-              <p>
-                I built and deployed a learning platform, then shipped new courses and updates in response to
-                client feedback.
-              </p>
-            </div>
-          </div>
-          <div class="row">
-            <strong>
-              Edunet Foundation
-              <small>June – July 2025</small>
-            </strong>
-            <div>
-              <h3>AI &amp; ML Intern</h3>
-              <p>
-                Through AICTE and IBM SkillsBuild, I prepared datasets, selected features and compared model
-                configurations using Python and Scikit-learn.
-              </p>
-            </div>
-          </div>
-          <div class="row">
-            <strong>
-              Cyberthreya
-              <small>July 2025</small>
-            </strong>
-            <div>
-              <h3>Cybersecurity Intern</h3>
-              <p>I trained for the role of a security operations center analyst.</p>
-            </div>
-          </div>
-          <div class="row">
-            <strong>
-              Tanasvi Technologies
-              <small>Completed May 2024</small>
-            </strong>
-            <div>
-              <h3>Intern</h3>
-              <p>
-                I completed a six-month internship in Visakhapatnam, working with the team on project
-                assignments.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="certifications">
-        <div class="heading"><h2>Certifications &amp; Achievements</h2></div>
-        <div class="wrap featured">
+        <div class="featured">
           <article>
             <div class="dates">
               <strong>SAP</strong>
@@ -343,13 +505,13 @@
             <em>Machine learning</em>
           </article>
         </div>
-        <details class="collection wrap">
-          <summary class="btn hot">
-            <span>View All Credentials</span>
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg>
-          </summary>
-          <div class="catalog">
-            <h3>Certifications &amp; badges (11)</h3>
+
+        <div class="catalog">
+          <details>
+            <summary>
+              Certifications &amp; badges (11)
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
             <ul>
               <li>
                 <a href="https://www.credly.com/badges/0d8a38e6-8175-45ef-a6df-53cbe5fa817c">
@@ -406,7 +568,12 @@
                 <small>HackerRank</small>
               </li>
             </ul>
-            <h3>Courses &amp; fellowships (7)</h3>
+          </details>
+          <details>
+            <summary>
+              Courses &amp; fellowships (7)
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
             <ul>
               <li>
                 AI Builders Fellowship
@@ -447,7 +614,12 @@
                 <small>GeeksforGeeks · Three weeks</small>
               </li>
             </ul>
-            <h3>Hackathons, workshops &amp; participation (9)</h3>
+          </details>
+          <details>
+            <summary>
+              Hackathons, workshops &amp; participation (9)
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
+            </summary>
             <ul>
               <li>
                 <a href="assets/credentials/gen-ai-academy.pdf">
@@ -496,174 +668,139 @@
                 <small>LCAT · Feb 2026</small>
               </li>
             </ul>
-            <a href="https://www.linkedin.com/in/nandiniganta/details/certifications/">
-              More on LinkedIn
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-              </svg>
-            </a>
-          </div>
-        </details>
-      </section>
-      <section id="projects">
-        <div class="heading"><h2>Things I've Built</h2></div>
-        <div class="wrap projects">
-          <article>
-            <img src="assets/projects/twiggy.jpg" loading="lazy" alt="" />
-            <div>
-              <h3>Twiggy Genie</h3>
-              <p>
-                For India AI Open Round 2, I built a food ordering demo. Users can search 3,000 dishes across
-                six cities and simulate a delivery, all through chat.
-              </p>
-              <div>
-                <em>MCP</em>
-                <em>Conversational AI</em>
-              </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/twiggy-genie">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
-                  </svg>
-                  Code
-                </a>
-                <a href="https://twiggy-genie-liard.vercel.app">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-                  </svg>
-                  Live demo
-                </a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <img src="assets/projects/energy.jpg" loading="lazy" alt="" />
-            <div>
-              <h3>Energy Prediction Dashboard</h3>
-              <p>
-                Our four-person hackathon team used eight building features to predict heating and cooling
-                loads. Designers can compare estimates before construction.
-              </p>
-              <div>
-                <em>Scikit-learn</em>
-                <em>Flask</em>
-                <em>Python</em>
-              </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/Energy-Consumption-Prediction">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
-                  </svg>
-                  Code
-                </a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <img src="assets/projects/match.svg" loading="lazy" alt="" />
-            <div>
-              <h3>AI Resume Analyzer</h3>
-              <p>
-                I combined semantic similarity with keyword matching to compare résumés with job descriptions.
-                The report identifies missing skills and suggests edits for each section.
-              </p>
-              <div>
-                <em>FastAPI</em>
-                <em>React</em>
-                <em>NLP</em>
-              </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/AI-Resume-Analyzer">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
-                  </svg>
-                  Code
-                </a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <img src="assets/projects/courses.svg" loading="lazy" alt="" />
-            <div>
-              <h3>Pythagoras LMS</h3>
-              <p>
-                I built a course platform for a training client with video lessons, payments and an admin
-                panel. Students unlock each new lesson by scoring at least 80% on a quiz.
-              </p>
-              <div>
-                <em>Web development</em>
-                <em>Access control</em>
-              </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/fea-training0">
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" />
-                  </svg>
-                  Code
-                </a>
-              </div>
-            </div>
-          </article>
+          </details>
         </div>
-        <a class="btn" href="https://github.com/gantaNandini?tab=repositories">
-          All GitHub Projects
-          <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" /></svg>
-        </a>
       </section>
       <section id="contact">
-        <div class="heading">
-          <h2>Let’s Connect</h2>
-          <p>Open to internships and full-time opportunities for 2027 graduates.</p>
+        <div class="wrap block split">
+          <div class="contact-info">
+            <div class="label">Get in touch</div>
+            <h2>
+              Let’s discuss
+              <span>your project.</span>
+            </h2>
+            <p>
+              Tell me what you want to build, who it’s for and what you’d like my help with. If you’re
+              hiring, I’d love to hear about the role.
+            </p>
+            <div class="email">
+              <a href="mailto:nandiniganta18@gmail.com">nandiniganta18@gmail.com</a>
+              <button id="copy" aria-label="Copy email address">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M8 8h13v13H8zM4 16H3V3h13v1" />
+                </svg>
+              </button>
+            </div>
+            <div id="copied" role="status"></div>
+          </div>
+          <form action="mailto:nandiniganta18@gmail.com" method="post" enctype="text/plain">
+            <fieldset>
+              <legend>What’s on your mind?</legend>
+              <label>
+                <input type="radio" name="intent" value="Project" checked />
+                <span>Discuss a project</span>
+              </label>
+              <label>
+                <input type="radio" name="intent" value="Hiring" />
+                <span>Hiring opportunity</span>
+              </label>
+            </fieldset>
+            <div class="fields">
+              <label>
+                Your name
+                <input name="name" autocomplete="name" required maxlength="80" placeholder="Full name" />
+              </label>
+              <label>
+                Email address
+                <input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="150"
+                  placeholder="you@company.com"
+                />
+              </label>
+              <label>
+                Company
+                <small>(optional)</small>
+                <input
+                  name="company"
+                  autocomplete="organization"
+                  maxlength="110"
+                  placeholder="Company or team"
+                />
+              </label>
+              <label data-mode="Project">
+                Project type
+                <select name="project">
+                  <option>AI or machine learning</option>
+                  <option>Website or web app</option>
+                  <option>Data dashboard</option>
+                  <option>Automation</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label data-mode="Project">
+                Timeline
+                <select name="timeline">
+                  <option>Flexible</option>
+                  <option>Within a month</option>
+                  <option>1–3 months</option>
+                  <option>3+ months</option>
+                </select>
+              </label>
+              <label data-mode="Project">
+                Budget
+                <small>(optional)</small>
+                <input name="budget" maxlength="50" placeholder="Amount or range" />
+              </label>
+              <label data-mode="Hiring" hidden>
+                Opportunity
+                <select name="position">
+                  <option>Full-time role</option>
+                  <option>Internship</option>
+                  <option>Contract</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="wide">
+                <span id="prompt">Project details</span>
+                <textarea
+                  name="message"
+                  maxlength="1300"
+                  required
+                  rows="4"
+                  placeholder="What would you like to build?"
+                ></textarea>
+              </label>
+            </div>
+            <div class="actions">
+              <button class="btn" type="submit">
+                Create email draft
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" />
+                </svg>
+              </button>
+              <button type="button" class="copytext" id="copybrief">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M8 8h13v13H8zM4 16H3V3h13v1" />
+                </svg>
+                Copy message
+              </button>
+            </div>
+            <small id="status" role="status">
+              Your email app will open for you to review and send the message.
+            </small>
+          </form>
         </div>
-        <div class="email">
-          <a href="mailto:nandiniganta18@gmail.com">nandiniganta18@gmail.com</a>
-          <button id="copy" aria-label="Copy email address">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M8 8h13v13H8zM4 16H3V3h13v1" />
-            </svg>
-          </button>
-        </div>
-        <div id="status" role="status"></div>
-        <form action="mailto:nandiniganta18@gmail.com" method="post" enctype="text/plain">
-          <label>
-            Your name
-            <input name="name" autocomplete="name" required maxlength="80" />
-          </label>
-          <label>
-            Email address
-            <input name="email" type="email" autocomplete="email" required maxlength="150" />
-          </label>
-          <label>
-            Subject
-            <input
-              required
-              name="subject"
-              maxlength="110"
-              placeholder="Internship, full-time role or collaboration"
-            />
-          </label>
-          <label>
-            Message
-            <textarea
-              name="message"
-              required
-              maxlength="1200"
-              rows="4"
-              placeholder="Tell me about the opportunity"
-            ></textarea>
-          </label>
-          <button class="btn" type="submit">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M2 5h20v14H2z M2 6l10 7 10-7" />
-            </svg>
-            Open Email Draft
-          </button>
-          <small>Review and send the message in your email app.</small>
-        </form>
       </section>
     </main>
     <footer class="wrap">
-      <a href="#home" class="brand">Nandini Ganta</a>
+      <a href="#home" class="brand">
+        <img src="favicon.svg" alt="" width="38" height="38" />
+        Nandini Ganta
+      </a>
       <div class="inline">
         <a href="https://github.com/gantaNandini">
           GitHub
@@ -684,13 +821,10 @@
           </svg>
         </a>
       </div>
+      <a href="#home">
+        Back to top
+        <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7" /></svg>
+      </a>
     </footer>
-    <a class="top btn" href="#home" aria-label="Back to top">
-      <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-        <path
-          d="M14 6c3-3 6-3 8-3 0 3-1 6-3 9l-6 6-7-7z M6 11H2l4-4 6 1 M13 18v4l4-4-1-4 M8 17l-4 4 M6 15l-4 4 M10 19l-3 3 M17 7a1.5 1.5 0 1 0 .01 0"
-        />
-      </svg>
-    </a>
   </body>
 </html>
