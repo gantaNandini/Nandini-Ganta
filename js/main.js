@@ -166,6 +166,7 @@ function setupHome() {
 }
 function setupArchive() {
   const search = $("#search"),
+    liveOnly = $("#live-only"),
     category = $("#filter"),
     clear = $("#clear");
   const cards = [...document.querySelectorAll(".repo")];
@@ -176,18 +177,21 @@ function setupArchive() {
       const match = words.every((word) =>
         (card.textContent + " " + card.dataset.tools).toLowerCase().includes(word),
       );
-      card.hidden = !match || !!(category.value && category.value !== card.dataset.category);
+      card.hidden =
+        (liveOnly.checked && !card.querySelector(".launch")) ||
+        !match ||
+        !!(category.value && category.value !== card.dataset.category);
       if (!card.hidden) count++;
     }
     $("#count").textContent = count
-      ? count + " of " + cards.length + " repositories"
+      ? count + " of " + cards.length + " projects"
       : "No matches. Try a different search or category.";
     clear.hidden = count !== 0;
-    $(".empty").hidden = !!category.value || !!search.value;
   }
   search.oninput = filter;
-  category.onchange = filter;
+  category.onchange = liveOnly.onchange = filter;
   clear.onclick = () => {
+    liveOnly.checked = false;
     search.value = category.value = "";
     filter();
     search.focus();
@@ -203,3 +207,68 @@ function progress() {
 }
 addEventListener("scroll", progress, { passive: true });
 new ResizeObserver(progress).observe(document.body);
+
+function setupWalkthroughs() {
+  const modal = document.createElement("dialog");
+  modal.className = "walkthrough";
+  modal.setAttribute("aria-labelledby", "project-title");
+  modal.innerHTML = `
+ <div class="story-head"><h2 id="project-title"></h2><button autofocus type="button" class="dismiss" aria-label="Close project">×</button></div>
+ <div class="story-content">
+   <figure>
+     <a class="full-image" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab"><img alt=""><span aria-hidden="true">↗</span></a>
+     <figcaption>
+      <span class="caption" aria-live="polite"></span>
+      <div class="controls"><button type="button" aria-label="Previous screenshot">←</button><span class="counter"></span><button type="button" aria-label="Next screenshot">→</button></div>
+     </figcaption>
+   </figure>
+   <div class="label">How it works</div>
+   <p class="explain"></p>
+   <div class="project-actions"></div>
+   <small class="cold-start">The hosted demo may take a minute or two to start.</small>
+ </div>`;
+  document.body.append(modal);
+  const find = (selector) => modal.querySelector(selector);
+  let slides = [],
+    current = 0;
+  function showSlide(n) {
+    if (!slides.length) return;
+    current = (n + slides.length) % slides.length;
+    const [src, caption] = slides[current];
+    find("img").alt = caption;
+    find("img").src = src;
+    find(".full-image").href = src;
+    find(".caption").textContent = caption;
+    find(".counter").textContent = current + 1 + " / " + slides.length;
+  }
+  find(".dismiss").onclick = () => modal.close();
+  modal.onclick = (e) => {
+    if (e.target === modal) modal.close();
+  };
+  find(".controls button:first-child").onclick = () => showSlide(current - 1);
+  find(".controls button:last-child").onclick = () => showSlide(current + 1);
+  modal.onkeydown = (e) => {
+    if (e.key === "ArrowRight") showSlide(current + 1);
+    if (e.key === "ArrowLeft") showSlide(current - 1);
+  };
+  for (const card of document.querySelectorAll("[data-project]")) {
+    const open = card.querySelector(".story");
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a") || window.getSelection()?.toString()) return;
+      const tour = walkthroughs[card.dataset.project];
+      slides = tour.slides;
+      find("#project-title").textContent = card.querySelector("h3").textContent;
+      find(".explain").textContent = tour.description;
+      find("figure").hidden = !slides.length;
+      find(".controls").hidden = slides.length < 2;
+      showSlide(0);
+      const links = [...card.querySelectorAll(".project-actions a")].map((link) => link.cloneNode(true));
+      find(".project-actions").replaceChildren(...links);
+      find(".cold-start").hidden = !links.some((link) => link.hostname.endsWith(".onrender.com"));
+      open.focus({ preventScroll: true });
+      modal.showModal();
+      modal.scrollTop = 0;
+    });
+  }
+}
+setupWalkthroughs();

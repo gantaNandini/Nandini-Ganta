@@ -10,17 +10,18 @@
     />
     <meta property="og:title" content="Nandini Ganta | AI &amp; Software Developer" />
     <meta property="og:image" content="https://gantanandini.github.io/Nandini-Ganta/assets/portrait.jpg" />
-    <link rel="icon" href="favicon.svg?sky1" />
+    <link rel="icon" href="favicon.svg?tour2" />
     <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/style.css?v=sky1" />
-    <script defer src="js/main.js?v=sky1"></script>
+    <link rel="stylesheet" href="css/style.css?v=tour2" />
+    <script defer src="js/walkthroughs.js?v=tour2"></script>
+    <script defer src="js/main.js?v=tour2"></script>
   </head>
   <body>
     <header>
       <div class="progress"></div>
       <div class="wrap bar">
         <a href="#home" class="brand">
-          <img src="favicon.svg?sky1" alt="" width="38" height="38" />
+          <img src="favicon.svg?tour2" alt="" width="38" height="38" />
           Nandini Ganta
         </a>
         <nav id="nav" aria-label="Main">
@@ -189,15 +190,13 @@
           </a>
         </aside>
         <div class="showcase">
-          <article class="work" id="work-1">
+          <article class="work" data-project="1" id="work-1">
             <div class="art">
-              <img src="assets/projects/land.jpg" alt="" loading="lazy" />
-              <span class="seal">
-                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M12 2 3 6V11Q3 18 12 22Q21 18 21 11V6ZM8 12l3 3 5-6" />
-                </svg>
-                LandChain Secure
-              </span>
+              <img
+                src="assets/screens/1-1.jpg"
+                alt="Browse the listed parcels as a buyer and select a property."
+                loading="lazy"
+              />
             </div>
             <div class="copy">
               <div class="label">01 &nbsp; / &nbsp; Blockchain · Security</div>
@@ -212,9 +211,36 @@
                 <em>Node.js</em>
                 <em>Digital signatures</em>
               </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/landchain-secure.">
-                  View on GitHub
+              <div class="project-actions">
+                <button
+                  class="story"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-label="How LandChain Secure works"
+                >
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                  </svg>
+                  How it works
+                </button>
+                <a
+                  class="launch"
+                  href="https://landchain-secure-ihu9.onrender.com/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Live demo
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 19 19 5M5 5H19V19" />
+                  </svg>
+                </a>
+                <a
+                  class="source"
+                  href="https://github.com/gantaNandini/landchain-secure."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
@@ -222,8 +248,14 @@
               </div>
             </div>
           </article>
-          <article class="work" id="work-2">
-            <div class="art"><img src="assets/projects/twiggy.jpg" alt="" loading="lazy" /></div>
+          <article class="work" data-project="2" id="work-2">
+            <div class="art">
+              <img
+                src="assets/screens/2-1.png"
+                alt="Ask for a meal and compare the suggestions in chat."
+                loading="lazy"
+              />
+            </div>
             <div class="copy">
               <div class="label">02 &nbsp; / &nbsp; Conversational AI</div>
               <h3>Twiggy Genie</h3>
@@ -236,15 +268,36 @@
                 <em>MCP</em>
                 <em>AI agents</em>
               </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/twiggy-genie">
-                  View on GitHub
+              <div class="project-actions">
+                <button
+                  class="story"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-label="How Twiggy Genie works"
+                >
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                  </svg>
+                  How it works
+                </button>
+                <a
+                  class="launch"
+                  href="https://twiggy-genie-liard.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Live demo
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
                 </a>
-                <a href="https://twiggy-genie-liard.vercel.app">
-                  Live demo
+                <a
+                  class="source"
+                  href="https://github.com/gantaNandini/twiggy-genie"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
@@ -252,8 +305,14 @@
               </div>
             </div>
           </article>
-          <article class="work" id="work-31">
-            <div class="art"><img src="assets/projects/energy.jpg" alt="" loading="lazy" /></div>
+          <article class="work" data-project="31" id="work-31">
+            <div class="art">
+              <img
+                src="assets/screens/31-1.jpg"
+                alt="Enter the building geometry, orientation and glazing details."
+                loading="lazy"
+              />
+            </div>
             <div class="copy">
               <div class="label">03 &nbsp; / &nbsp; Machine learning</div>
               <h3>Energy prediction dashboard</h3>
@@ -266,9 +325,36 @@
                 <em>Flask</em>
                 <em>Python</em>
               </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/Energy-Consumption-Prediction">
-                  View on GitHub
+              <div class="project-actions">
+                <button
+                  class="story"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-label="How Energy prediction dashboard works"
+                >
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                  </svg>
+                  How it works
+                </button>
+                <a
+                  class="launch"
+                  href="https://energy-prediction-in-house.onrender.com/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Live demo
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 19 19 5M5 5H19V19" />
+                  </svg>
+                </a>
+                <a
+                  class="source"
+                  href="https://github.com/gantaNandini/Energy-Consumption-Prediction"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
@@ -276,8 +362,14 @@
               </div>
             </div>
           </article>
-          <article class="work" id="work-17">
-            <div class="art"><img src="assets/projects/match.svg" alt="" loading="lazy" /></div>
+          <article class="work" data-project="17" id="work-17">
+            <div class="art">
+              <img
+                src="assets/screens/17-1.jpg"
+                alt="Start a new résumé analysis from the home screen."
+                loading="lazy"
+              />
+            </div>
             <div class="copy">
               <div class="label">04 &nbsp; / &nbsp; Natural language processing</div>
               <h3>AI Resume Analyzer</h3>
@@ -290,9 +382,25 @@
                 <em>React</em>
                 <em>NLP</em>
               </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/AI-Resume-Analyzer">
-                  View on GitHub
+              <div class="project-actions">
+                <button
+                  class="story"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-label="How AI Resume Analyzer works"
+                >
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                  </svg>
+                  How it works
+                </button>
+                <a
+                  class="source"
+                  href="https://github.com/gantaNandini/AI-Resume-Analyzer"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
@@ -300,8 +408,14 @@
               </div>
             </div>
           </article>
-          <article class="work" id="work-4">
-            <div class="art"><img src="assets/projects/courses.svg" alt="" loading="lazy" /></div>
+          <article class="work" data-project="4" id="work-4">
+            <div class="art">
+              <img
+                src="assets/screens/4-1.jpg"
+                alt="Explore engineering training and upcoming workshops."
+                loading="lazy"
+              />
+            </div>
             <div class="copy">
               <div class="label">05 &nbsp; / &nbsp; Full-stack development</div>
               <h3>Pythagoras LMS</h3>
@@ -314,9 +428,31 @@
                 <em>Next.js</em>
                 <em>PostgreSQL</em>
               </div>
-              <div class="inline">
-                <a href="https://github.com/gantaNandini/fea-training0">
-                  View on GitHub
+              <div class="project-actions">
+                <button
+                  class="story"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-label="How Pythagoras LMS works"
+                >
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                  </svg>
+                  How it works
+                </button>
+                <a class="launch" href="https://www.fea-training.com/" target="_blank" rel="noopener">
+                  Live demo
+                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 19 19 5M5 5H19V19" />
+                  </svg>
+                </a>
+                <a
+                  class="source"
+                  href="https://github.com/gantaNandini/fea-training0"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M5 19 19 5M5 5H19V19" />
                   </svg>
@@ -488,17 +624,20 @@
           <details>
             <summary>
               <span>
-                <b>Intern</b>
+                <b>Python Development Intern</b>
                 <small>Tanasvi Technologies</small>
               </span>
               <time>Completed May 2024</time>
               <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
             </summary>
-            <p>I completed a six-month internship in Visakhapatnam and contributed to team projects.</p>
+            <p>
+              I worked on Python development projects with the team in Visakhapatnam during a six-month
+              internship.
+            </p>
           </details>
         </div>
       </section>
-      <section id="education" class="wrap block split">
+      <section id="education" class="wrap block">
         <div class="heading">
           <div class="label">Background</div>
           <h2>
@@ -536,7 +675,12 @@
             </div>
           </article>
           <article>
-            <div class="meta">Completed</div>
+            <div class="meta">
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 9l10-5 10 5-10 5zM6 12v5q6 5 12 0v-5M22 9v8" />
+              </svg>
+              Completed
+            </div>
             <h3>ICSE · Class 10</h3>
             <p>
               Fort Catholic Girls School
@@ -602,79 +746,70 @@
           </article>
         </div>
 
-        <div class="catalog">
-          <details>
-            <summary>
-              Certifications &amp; badges (11)
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
-            </summary>
+        <div class="issuers">
+          <article class="issuer">
+            <h3>Google &amp; Google Cloud</h3>
             <ul>
               <li>
-                <a href="https://www.credly.com/badges/0d8a38e6-8175-45ef-a6df-53cbe5fa817c">
-                  SAP Certified – Back-End Developer – ABAP Cloud
+                Agentic AI Day
+                <small>Hack2skill · Participation</small>
+              </li>
+              <li>
+                <a href="assets/credentials/gen-ai-academy.pdf">
+                  Gen AI Academy APAC 2026 · Cohort 2
                   <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
                   </svg>
                 </a>
-                <small>SAP · Oct 2026 – Oct 2027</small>
-              </li>
-              <li>
-                Agentic AI Certified Foundations Associate
-                <small>Oracle · Sep 2026 – Sep 2028</small>
-              </li>
-              <li>
-                <a href="https://www.credly.com/badges/0132f0c2-8c7d-4b83-80ca-98d2b14a24d2">
-                  Artificial Intelligence Fundamentals
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-                  </svg>
-                </a>
-                <small>IBM SkillsBuild · Jul 2025</small>
-              </li>
-              <li>
-                Derive Insights from BigQuery Data
-                <small>Google Cloud · Jul 2024</small>
-              </li>
-              <li>
-                Introduction to Industry 4.0 and Industrial Internet of Things
-                <small>NPTEL · IIT Kharagpur · Elite · 75% · Apr 2026</small>
-              </li>
-              <li>
-                Frontend Developer (React)
-                <small>HackerRank · Feb 2026</small>
-              </li>
-              <li>
-                Principles of Generative AI
-                <small>Infosys Springboard · Apr 2026</small>
-              </li>
-              <li>
-                Artificial Intelligence Primer
-                <small>Infosys Springboard · Apr 2026</small>
+                <small>Hack2skill · Hackathon · Aug 2026</small>
               </li>
               <li>
                 Generative AI Skill Badge
-                <small>Google Cloud</small>
               </li>
               <li>
-                Python (Silver)
-                <small>HackerRank</small>
+                Introduction to Large Language Models
+                <small>Mar 2026</small>
               </li>
               <li>
-                Java (Basics)
-                <small>HackerRank</small>
+                Derive Insights from BigQuery Data
+                <small>Skill badge · Jul 2024</small>
               </li>
             </ul>
-          </details>
-          <details>
-            <summary>
-              Courses &amp; fellowships (7)
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
-            </summary>
+          </article>
+          <article class="issuer">
+            <h3>GDG Cloud Kochi</h3>
             <ul>
               <li>
-                AI Builders Fellowship
-                <small>ALTA · Four weeks · May 2026</small>
+                <span class="season">Code Vipassana · Season 15</span>
+                Agentic Data Cloud in Action &amp; Evaluation
+                <small>Completed</small>
               </li>
+              <li>
+                <span class="season">Code Vipassana · Season 14</span>
+                Building Serverless Data Agents
+                <small>Outstanding performance</small>
+              </li>
+              <li>
+                <span class="season">Code Vipassana · Season 13</span>
+                Building 100% Postgres Compatible AI Applications with Google Cloud
+                <small>Exceptional performance</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>HackerRank</h3>
+            <ul>
+              <li>
+                Frontend Developer (React)
+                <small>Feb 2026</small>
+              </li>
+              <li>Python (Silver)</li>
+              <li>Java (Basics)</li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>Cisco</h3>
+            <ul>
               <li>
                 <a href="assets/credentials/python-1.pdf">
                   Python Essentials 1
@@ -682,7 +817,7 @@
                     <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
                   </svg>
                 </a>
-                <small>Cisco · Nov 2026</small>
+                <small>Nov 2026</small>
               </li>
               <li>
                 <a href="assets/credentials/python-2.pdf">
@@ -691,41 +826,57 @@
                     <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
                   </svg>
                 </a>
-                <small>Cisco · Jun 2026</small>
+                <small>Jun 2026</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>Infosys Springboard</h3>
+            <ul>
+              <li>
+                Principles of Generative AI
+                <small>Apr 2026</small>
               </li>
               <li>
-                Introduction to Large Language Models
-                <small>Google · Mar 2026</small>
+                Artificial Intelligence Primer
+                <small>Apr 2026</small>
               </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>Kaggle</h3>
+            <ul>
               <li>
                 Pandas
-                <small>Kaggle · Sep 2025</small>
+                <small>Sep 2025</small>
               </li>
               <li>
                 Intro to SQL
-                <small>Kaggle · Sep 2025</small>
-              </li>
-              <li>
-                Python course
-                <small>GeeksforGeeks · Three weeks</small>
+                <small>Sep 2025</small>
               </li>
             </ul>
-          </details>
-          <details>
-            <summary>
-              Hackathons, workshops &amp; participation (9)
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></svg>
-            </summary>
+          </article>
+          <article class="issuer">
+            <h3>NPTEL · IIT Kharagpur</h3>
             <ul>
               <li>
-                <a href="assets/credentials/gen-ai-academy.pdf">
-                  Gen AI Academy APAC 2026 · Cohort 2 Hackathon
-                  <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                    <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
-                  </svg>
-                </a>
-                <small>Google Cloud · Hack2skill · Aug 2026</small>
+                Introduction to Industry 4.0 and Industrial Internet of Things
+                <small>Elite · 75% · Apr 2026</small>
               </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>ALTA</h3>
+            <ul>
+              <li>
+                AI Builders Fellowship
+                <small>Four weeks · May 2026</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>The Economic Times</h3>
+            <ul>
               <li>
                 <a href="assets/credentials/et-ai-hackathon.pdf">
                   ET AI Hackathon 2.0
@@ -733,38 +884,46 @@
                     <path d="M14 3h7v7M21 3 10 14M10 4H4v16h16v-6" />
                   </svg>
                 </a>
-                <small>The Economic Times · Aug 2026</small>
-              </li>
-              <li>
-                Agentic AI Day
-                <small>Google Cloud · Hack2skill</small>
-              </li>
-              <li>
-                Code Vipassana 15 · Agentic Data Cloud in Action &amp; Evaluation
-                <small>GDG Cloud Kochi</small>
-              </li>
-              <li>
-                Code Vipassana 14 · Building Serverless Data Agents
-                <small>GDG Cloud Kochi · Outstanding performance</small>
-              </li>
-              <li>
-                Code Vipassana 13 · Building 100% Postgres Compatible AI Applications with Google Cloud
-                <small>GDG Cloud Kochi · Exceptional performance</small>
-              </li>
-              <li>
-                Generative AI Mastery Workshop
-                <small>NxtWave · Sep 2025</small>
-              </li>
-              <li>
-                AI Tools Workshop
-                <small>United Latino Students Association · Jun 2025</small>
-              </li>
-              <li>
-                Internship Common Aptitude Test
-                <small>LCAT · Feb 2026</small>
+                <small>Hackathon · Aug 2026</small>
               </li>
             </ul>
-          </details>
+          </article>
+          <article class="issuer">
+            <h3>NxtWave</h3>
+            <ul>
+              <li>
+                Generative AI Mastery Workshop
+                <small>Sep 2025</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>GeeksforGeeks</h3>
+            <ul>
+              <li>
+                Python course
+                <small>Three weeks</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>United Latino Students Association</h3>
+            <ul>
+              <li>
+                AI Tools Workshop
+                <small>Jun 2025</small>
+              </li>
+            </ul>
+          </article>
+          <article class="issuer">
+            <h3>LCAT</h3>
+            <ul>
+              <li>
+                Internship Common Aptitude Test
+                <small>Participation · Feb 2026</small>
+              </li>
+            </ul>
+          </article>
         </div>
       </section>
       <section id="contact">
@@ -897,7 +1056,7 @@
     </a>
     <footer class="wrap">
       <a href="#home" class="brand">
-        <img src="favicon.svg?sky1" alt="" width="38" height="38" />
+        <img src="favicon.svg?tour2" alt="" width="38" height="38" />
         Nandini Ganta
       </a>
       <div class="inline">

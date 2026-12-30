@@ -10,17 +10,18 @@
     />
     <meta property="og:title" content="Nandini Ganta | AI &amp; Software Developer" />
     <meta property="og:image" content="https://gantanandini.github.io/Nandini-Ganta/assets/portrait.jpg" />
-    <link rel="icon" href="favicon.svg?sky1" />
+    <link rel="icon" href="favicon.svg?tour2" />
     <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/style.css?v=sky1" />
-    <script defer src="js/main.js?v=sky1"></script>
+    <link rel="stylesheet" href="css/style.css?v=tour2" />
+    <script defer src="js/walkthroughs.js?v=tour2"></script>
+    <script defer src="js/main.js?v=tour2"></script>
   </head>
   <body class="archive" id="top">
     <header>
       <div class="progress"></div>
       <div class="wrap bar">
         <a href="index.html#home" class="brand">
-          <img src="favicon.svg?sky1" alt="" width="38" height="38" />
+          <img src="favicon.svg?tour2" alt="" width="38" height="38" />
           Nandini Ganta
         </a>
         <nav id="nav" aria-label="Main">
@@ -60,7 +61,7 @@
           All
           <i>projects</i>
         </h1>
-        <p>Explore my public GitHub projects, coursework and experiments.</p>
+        <p>Open a project to see how it works, browse screenshots or try a live demo.</p>
         <div class="searchbar">
           <input
             type="search"
@@ -79,700 +80,1522 @@
             <option>Other</option>
           </select>
         </div>
-        <div id="count" role="status">41 repositories</div>
+        <div class="filter-info">
+          <div id="count" role="status">39 projects</div>
+          <label class="demo-filter">
+            <input id="live-only" type="checkbox" />
+            Live demos only
+          </label>
+        </div>
         <div class="results">
-          <a
+          <article
             class="repo"
             data-tools="blockchain encryption cyber security Node.js land registration"
-            href="https://github.com/gantaNandini/landchain-secure."
+            data-project="1"
             data-category="Security"
           >
-            <div class="thumb"><img src="assets/projects/land.jpg" alt="" loading="lazy" /></div>
-            <div class="label">
-              Security
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/1-1.jpg"
+                alt="Browse the listed parcels as a buyer and select a property."
+                loading="lazy"
+              />
             </div>
+            <div class="label">Security</div>
             <h3>LandChain Secure</h3>
             <p>
               A blockchain land registration demo with encrypted documents, three-party signatures and a
               verifiable transfer history.
             </p>
             <small>landchain-secure. · JavaScript</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How LandChain Secure works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://landchain-secure-ihu9.onrender.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/landchain-secure."
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="machine learning security scams fraud detection"
-            href="https://github.com/gantaNandini/ET-hackaton"
+            data-project="14"
             data-category="Security"
           >
-            <div class="thumb"><img src="assets/projects/shield.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              Security
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/14-1.jpg"
+                alt="Choose a tool from the fraud prevention dashboard."
+                loading="lazy"
+              />
             </div>
+            <div class="label">Security</div>
             <h3>Raksha Shield</h3>
             <p>
               An ET AI Hackathon prototype for scam reporting, fraud detection and currency image analysis.
             </p>
             <small>ET-hackaton · TypeScript</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Raksha Shield works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/ET-hackaton"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="Python RAG FastAPI evaluation"
-            href="https://github.com/gantaNandini/ai-coach"
+            data-project="16"
             data-category="AI &amp; data"
           >
-            <div class="thumb"><img src="assets/projects/mentor.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/16-1.jpg"
+                alt="Local preview of the coaching platform’s entry screen."
+                loading="lazy"
+              />
             </div>
+            <div class="label">AI &amp; data</div>
             <h3>AI Coach</h3>
             <p>
               A coaching platform with organization-specific knowledge bases, rubrics and feedback backed by
               citations.
             </p>
             <small>ai-coach · Python</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button class="story" type="button" aria-haspopup="dialog" aria-label="How AI Coach works">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/ai-coach"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="conversational AI"
-            href="https://github.com/gantaNandini/twiggy-genie"
+            data-project="2"
             data-category="AI &amp; data"
           >
-            <div class="thumb"><img src="assets/projects/twiggy.jpg" alt="" loading="lazy" /></div>
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/2-1.png"
+                alt="Ask for a meal and compare the suggestions in chat."
+                loading="lazy"
+              />
             </div>
+            <div class="label">AI &amp; data</div>
             <h3>Twiggy Genie</h3>
             <p>Chat-based food ordering across six cities with 11 MCP tools and simulated delivery.</p>
             <small>twiggy-genie · Python</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Twiggy Genie works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://twiggy-genie-liard.vercel.app/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/twiggy-genie"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="Scikit-learn Python machine learning Flask"
-            href="https://github.com/gantaNandini/Energy-Consumption-Prediction"
+            data-project="31"
             data-category="AI &amp; data"
           >
-            <div class="thumb"><img src="assets/projects/energy.jpg" alt="" loading="lazy" /></div>
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/31-1.jpg"
+                alt="Enter the building geometry, orientation and glazing details."
+                loading="lazy"
+              />
             </div>
+            <div class="label">AI &amp; data</div>
             <h3>Energy prediction dashboard</h3>
             <p>Compare predicted heating and cooling loads across building designs.</p>
             <small>Energy-Consumption-Prediction · HTML</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Energy prediction dashboard works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://energy-prediction-in-house.onrender.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Energy-Consumption-Prediction"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="NLP Python React FastAPI"
-            href="https://github.com/gantaNandini/AI-Resume-Analyzer"
+            data-project="17"
             data-category="AI &amp; data"
           >
-            <div class="thumb"><img src="assets/projects/match.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/17-1.jpg"
+                alt="Start a new résumé analysis from the home screen."
+                loading="lazy"
+              />
             </div>
+            <div class="label">AI &amp; data</div>
             <h3>AI Resume Analyzer</h3>
             <p>Compare skills, keywords and meaning across résumés and job descriptions.</p>
             <small>AI-Resume-Analyzer · Python</small>
-          </a>
-          <a
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How AI Resume Analyzer works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/AI-Resume-Analyzer"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article
             class="repo"
             data-tools="Next.js React PostgreSQL TypeScript"
-            href="https://github.com/gantaNandini/fea-training0"
+            data-project="4"
             data-category="Web"
           >
-            <div class="thumb"><img src="assets/projects/courses.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="thumb">
+              <img
+                src="assets/screens/4-1.jpg"
+                alt="Explore engineering training and upcoming workshops."
+                loading="lazy"
+              />
             </div>
+            <div class="label">Web</div>
             <h3>Pythagoras LMS</h3>
             <p>Course delivery, video lessons, quiz progression and payments for a training provider.</p>
             <small>fea-training0 · TypeScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/HandsMen-Threads"
-            data-category="Salesforce"
-          >
-            <div class="thumb"><img src="assets/projects/threads.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              Salesforce
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Pythagoras LMS works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="launch" href="https://www.fea-training.com/" target="_blank" rel="noopener">
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/fea-training0"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="3" data-category="Salesforce">
+            <div class="label">Salesforce</div>
             <h3>HandsMen Threads</h3>
             <p>A fashion CRM with inventory tracking, campaign emails and loyalty upgrades.</p>
             <small>HandsMen-Threads · Apex</small>
-          </a>
-          <a
-            class="repo"
-            data-tools="Salesforce Apex"
-            href="https://github.com/gantaNandini/personal-loan-origination"
-            data-category="Salesforce"
-          >
-            <div class="thumb"><img src="assets/projects/loans.svg" alt="" loading="lazy" /></div>
-            <div class="label">
-              Salesforce
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How HandsMen Threads works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/HandsMen-Threads"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="Salesforce Apex" data-project="5" data-category="Salesforce">
+            <div class="label">Salesforce</div>
             <h3>Personal loan origination</h3>
             <p>
               A Salesforce lending workflow with eligibility rules, tiered approvals and repayment
               schedules.
             </p>
             <small>personal-loan-origination · Apex</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/-MyHandWrite-AI"
-            data-category="Desktop"
-          >
-            <div class="label">
-              Desktop
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Personal loan origination works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/personal-loan-origination"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="8" data-category="Desktop">
+            <div class="thumb">
+              <img
+                src="assets/screens/8-1.jpg"
+                alt="Local dashboard with recent documents and quick actions."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Desktop</div>
             <h3>MyHandWrite AI</h3>
             <p>A desktop application for AI-assisted handwriting, built with Electron and Vite.</p>
             <small>-MyHandWrite-AI · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/smartpick-ai"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How MyHandWrite AI works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/-MyHandWrite-AI"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="20" data-category="AI &amp; data">
+            <div class="thumb">
+              <img
+                src="assets/screens/20-1.jpg"
+                alt="The shopping assistant opens with product categories and a chat prompt."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">AI &amp; data</div>
             <h3>SmartPick AI</h3>
             <p>Recommend products based on budget, use case and preferences with Streamlit and Llama.</p>
             <small>smartpick-ai · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/Smart-Insurance"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How SmartPick AI works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="launch" href="https://smartpick-ai.streamlit.app/" target="_blank" rel="noopener">
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/smartpick-ai"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="19" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/19-1.jpg"
+                alt="The local home page introduces the insurance platform."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>Smart Insurance</h3>
             <p>
               Policy management, agent appointments and user accounts in a Spring-based insurance
               application.
             </p>
             <small>Smart-Insurance · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/-LifelineGrid"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Smart Insurance works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Smart-Insurance"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="42" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/42-1.jpg"
+                alt="Check the current ambulance dashboard."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>LifelineGrid</h3>
             <p>An ambulance dashboard with trip history and settings.</p>
             <small>-LifelineGrid · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/resume-job-matcher"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How LifelineGrid works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/-LifelineGrid/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/-LifelineGrid"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="23" data-category="AI &amp; data">
+            <div class="thumb">
+              <img
+                src="assets/screens/23-1.jpg"
+                alt="Choose a sample PDF, paste the job description and select Check Match."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">AI &amp; data</div>
             <h3>Résumé–job matcher</h3>
             <p>A Python matching engine with PDF parsing, job relevance scoring and skills analysis.</p>
             <small>resume-job-matcher · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/SHEILD-"
-            data-category="Security"
-          >
-            <div class="label">
-              Security
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Résumé–job matcher works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://resume-job-matcher-wphc.onrender.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/resume-job-matcher"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="40" data-category="Security">
+            <div class="thumb">
+              <img
+                src="assets/screens/40-1.jpg"
+                alt="The opening view of the personal safety website."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Security</div>
             <h3>SHEILD</h3>
             <p>A web interface for a personal safety platform.</p>
             <small>SHEILD- · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/ai-chatbot"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button class="story" type="button" aria-haspopup="dialog" aria-label="How SHEILD works">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/SHEILD-/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/SHEILD-"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="28" data-category="AI &amp; data">
+            <div class="thumb">
+              <img
+                src="assets/screens/28-1.jpg"
+                alt="Local chat interface before the first message."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">AI &amp; data</div>
             <h3>AI chatbot</h3>
             <p>A React chat interface connected to a FastAPI backend and the Groq API.</p>
             <small>ai-chatbot · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/employee-salary-detection1"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button class="story" type="button" aria-haspopup="dialog" aria-label="How AI chatbot works">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/ai-chatbot"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="29" data-category="AI &amp; data">
+            <div class="label">AI &amp; data</div>
             <h3>Salary analytics</h3>
-            <p>A Streamlit application for exploring employee data and estimating salaries.</p>
+            <p>
+              Explore the Adult Income dataset and classify annual income above or below the $50,000
+              threshold.
+            </p>
             <small>employee-salary-detection1 · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/PYTHAGORAS_FFS_Desktop_v1.0"
-            data-category="Desktop"
-          >
-            <div class="label">
-              Desktop
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Salary analytics works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/employee-salary-detection1"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="7" data-category="Desktop">
+            <div class="thumb">
+              <img
+                src="assets/screens/7-1.jpg"
+                alt="Local start screen for Pythagoras FFS."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Desktop</div>
             <h3>Pythagoras FFS</h3>
             <p>A desktop engineering application for fitness-for-service and surface crack assessments.</p>
             <small>PYTHAGORAS_FFS_Desktop_v1.0 · JavaScript</small>
-          </a>
-          <a class="repo" data-tools="" href="https://github.com/gantaNandini/tool" data-category="Desktop">
-            <div class="label">
-              Desktop
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Pythagoras FFS works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/PYTHAGORAS_FFS_Desktop_v1.0"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="13" data-category="Desktop">
+            <div class="thumb">
+              <img
+                src="assets/screens/13-1.png"
+                alt="Analysis outputs in the engineering application."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Desktop</div>
             <h3>AHBS Professional</h3>
             <p>Hydrodynamic analysis of 360-degree plain journal bearings.</p>
             <small>tool · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/task-1"
-            data-category="Desktop"
-          >
-            <div class="label">
-              Desktop
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How AHBS Professional works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="source" href="https://github.com/gantaNandini/tool" target="_blank" rel="noopener">
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="10" data-category="Desktop">
+            <div class="thumb">
+              <img
+                src="assets/screens/10-1.jpg"
+                alt="Local calculator with input fields, a computed value and a plot."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Desktop</div>
             <h3>Stress intensity calculator</h3>
             <p>An Electron implementation of an API 579-1 stress intensity factor calculator.</p>
             <small>task-1 · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/task2"
-            data-category="Desktop"
-          >
-            <div class="label">
-              Desktop
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Stress intensity calculator works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/task-1"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="11" data-category="Desktop">
+            <div class="thumb">
+              <img
+                src="assets/screens/11-1.jpg"
+                alt="Local input panel for the bearing analysis."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Desktop</div>
             <h3>Engineering calculations</h3>
             <p>A collection of Python engineering calculations and supporting reference material.</p>
             <small>task2 · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/A23126552266"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Engineering calculations works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="source" href="https://github.com/gantaNandini/task2" target="_blank" rel="noopener">
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="15" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/15-1.png"
+                alt="A sample scheduling request and the API response in Postman."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>Campus evaluation backend</h3>
             <p>Vehicle maintenance scheduling, notification delivery and shared logging middleware.</p>
             <small>A23126552266 · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/AHBS-Professional-Download"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Campus evaluation backend works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/A23126552266"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="12" data-category="Web">
+            <div class="thumb">
+              <img src="assets/screens/12-1.jpg" alt="Product page for AHBS Professional." loading="lazy" />
+            </div>
+            <div class="label">Web</div>
             <h3>AHBS download site</h3>
             <p>Product information and sample analysis plots for the engineering desktop application.</p>
             <small>AHBS-Professional-Download · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/music-player"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How AHBS download site works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/AHBS-Professional-Download/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/AHBS-Professional-Download"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="22" data-category="Web">
+            <div class="thumb">
+              <img src="assets/screens/22-1.jpg" alt="Music player layout and controls." loading="lazy" />
+            </div>
+            <div class="label">Web</div>
             <h3>Music player</h3>
             <p>Browser-based audio player interface with a JavaScript playback controller.</p>
             <small>music-player · JavaScript</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/anits-fest"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Music player works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/music-player/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/music-player"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="41" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/41-1.jpg"
+                alt="Local preview of the ANITS festival homepage."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>ANITS festival</h3>
             <p>College festival website including department-specific content.</p>
             <small>anits-fest · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/smartTech"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How ANITS festival works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/anits-fest"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="45" data-category="Web">
+            <div class="thumb">
+              <img src="assets/screens/45-1.jpg" alt="SmartTech landing page." loading="lazy" />
+            </div>
+            <div class="label">Web</div>
             <h3>SmartTech</h3>
             <p>A technology landing page built in HTML.</p>
             <small>smartTech · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/codealpha_tasks"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button class="story" type="button" aria-haspopup="dialog" aria-label="How SmartTech works">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/smartTech/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/smartTech"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="47" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/47-1.jpg"
+                alt="Local preview of the player interface from the CodeAlpha exercises."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>CodeAlpha tasks</h3>
             <p>A collection of web exercises including a player interface and image galleries.</p>
             <small>codealpha_tasks · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/Employee-salary-prediction"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How CodeAlpha tasks works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/codealpha_tasks"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="36" data-category="AI &amp; data">
+            <div class="thumb">
+              <img
+                src="assets/screens/36-1.jpg"
+                alt="Explore the dataset and summary statistics."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">AI &amp; data</div>
             <h3>Employee salary prediction</h3>
             <p>An employee salary estimation project with a saved model and Python interface.</p>
             <small>Employee-salary-prediction · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/Employee-salary-detection-2"
-            data-category="AI &amp; data"
-          >
-            <div class="label">
-              AI &amp; data
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Employee salary prediction works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Employee-salary-prediction"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="37" data-category="AI &amp; data">
+            <div class="thumb">
+              <img
+                src="assets/screens/37-1.jpg"
+                alt="Set the experience, test and interview values."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">AI &amp; data</div>
             <h3>Salary model · IBM</h3>
-            <p>A salary prediction exercise using experience and education as input features.</p>
+            <p>Estimate salary from years of experience, a test score and an interview score.</p>
             <small>Employee-salary-detection-2 · Python</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/jenkins-java-helloworld"
-            data-category="DevOps"
-          >
-            <div class="label">
-              DevOps
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Salary model · IBM works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Employee-salary-detection-2"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="24" data-category="DevOps">
+            <div class="label">DevOps</div>
             <h3>Java CI starter</h3>
             <p>A small Java program with a Jenkins pipeline.</p>
             <small>jenkins-java-helloworld · Java</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/jenkins-pipeline-demo2"
-            data-category="DevOps"
-          >
-            <div class="label">
-              DevOps
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Java CI starter works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/jenkins-java-helloworld"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="25" data-category="DevOps">
+            <div class="label">DevOps</div>
             <h3>Jenkins pipeline</h3>
             <p>A Jenkinsfile for practicing continuous integration.</p>
             <small>jenkins-pipeline-demo2</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/Week7-Docker"
-            data-category="DevOps"
-          >
-            <div class="label">
-              DevOps
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Jenkins pipeline works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/jenkins-pipeline-demo2"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="32" data-category="DevOps">
+            <div class="thumb">
+              <img
+                src="assets/screens/32-1.png"
+                alt="The hello-world container confirms Docker is running."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">DevOps</div>
             <h3>Docker fundamentals</h3>
             <p>Week seven coursework on Docker and containers.</p>
             <small>Week7-Docker</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/my-first-repo"
-            data-category="DevOps"
-          >
-            <div class="label">
-              DevOps
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Docker fundamentals works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Week7-Docker"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="34" data-category="DevOps">
+            <div class="label">DevOps</div>
             <h3>DevOps introduction</h3>
-            <p>An initial Git repository with DevOps coursework.</p>
+            <p>My first Git workflow, from creating a local repository to pushing a branch to GitHub.</p>
             <small>my-first-repo</small>
-          </a>
-          <a class="repo" data-tools="" href="https://github.com/gantaNandini/Fest" data-category="Web">
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How DevOps introduction works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/my-first-repo"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="44" data-category="Web">
+            <div class="thumb">
+              <img src="assets/screens/44-1.jpg" alt="The festival home page." loading="lazy" />
+            </div>
+            <div class="label">Web</div>
             <h3>Fest website</h3>
             <p>An earlier college festival site with a computer science department page.</p>
             <small>Fest · HTML</small>
-          </a>
-          <a class="repo" data-tools="" href="https://github.com/gantaNandini/Form1" data-category="Web">
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Fest website works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="launch" href="https://gantanandini.github.io/Fest/" target="_blank" rel="noopener">
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a class="source" href="https://github.com/gantaNandini/Fest" target="_blank" rel="noopener">
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="43" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/43-1.jpg"
+                alt="The feedback form and its input fields."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>Form design</h3>
             <p>An HTML form layout with a gradient background.</p>
             <small>Form1 · HTML</small>
-          </a>
-          <a class="repo" data-tools="" href="https://github.com/gantaNandini/Form" data-category="Web">
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button class="story" type="button" aria-haspopup="dialog" aria-label="How Form design works">
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="launch" href="https://gantanandini.github.io/Form1/" target="_blank" rel="noopener">
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a class="source" href="https://github.com/gantaNandini/Form1" target="_blank" rel="noopener">
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="46" data-category="Web">
+            <div class="thumb">
+              <img src="assets/screens/46-1.jpg" alt="Registration form in the browser." loading="lazy" />
+            </div>
+            <div class="label">Web</div>
             <h3>Registration form</h3>
             <p>A standalone HTML registration form.</p>
             <small>Form · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/Nandini-Ganta"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Registration form works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a class="launch" href="https://gantanandini.github.io/Form/" target="_blank" rel="noopener">
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a class="source" href="https://github.com/gantaNandini/Form" target="_blank" rel="noopener">
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="0" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/0-1.jpg"
+                alt="The portfolio homepage with links to projects and my résumé."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>Nandini Ganta</h3>
             <p>Source for this personal website and project archive.</p>
             <small>Nandini-Ganta · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/portfolio"
-            data-category="Web"
-          >
-            <div class="label">
-              Web
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Nandini Ganta works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/Nandini-Ganta/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/Nandini-Ganta"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
+          </article>
+          <article class="repo" data-tools="" data-project="39" data-category="Web">
+            <div class="thumb">
+              <img
+                src="assets/screens/39-1.jpg"
+                alt="Opening section of my first portfolio."
+                loading="lazy"
+              />
+            </div>
+            <div class="label">Web</div>
             <h3>First portfolio</h3>
             <p>An earlier portfolio built with HTML and CSS.</p>
             <small>portfolio · HTML</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/my_first"
-            data-category="Other"
-          >
-            <div class="label">
-              Other
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How First portfolio works"
+              >
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 4h18v16H3zM3 15l5-5 6 6 3-3 4 4M15 8h2" />
+                </svg>
+                How it works
+              </button>
+              <a
+                class="launch"
+                href="https://gantanandini.github.io/portfolio/"
+                target="_blank"
+                rel="noopener"
+              >
+                Live demo
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/portfolio"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
-            <h3>Presentation exercise</h3>
-            <p>A slide deck for a coursework assignment.</p>
+          </article>
+          <article class="repo" data-tools="" data-project="33" data-category="Other">
+            <div class="label">Other</div>
+            <h3>Git from local to remote</h3>
+            <p>A slide deck tracing changes from a local Git repository to GitHub.</p>
             <small>my_first</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/app-download"
-            data-category="Other"
-          >
-            <div class="label">
-              Other
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
+            <div class="project-actions">
+              <button
+                class="story"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="How Git from local to remote works"
+              >
+                How it works
+              </button>
+              <a
+                class="source"
+                href="https://github.com/gantaNandini/my_first"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+                <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M5 5H19V19" />
+                </svg>
+              </a>
             </div>
-            <h3>App download</h3>
-            <p>A README-only repository for a download page.</p>
-            <small>app-download</small>
-          </a>
-          <a
-            class="repo"
-            data-tools=""
-            href="https://github.com/gantaNandini/-smartpick-ai"
-            data-category="Other"
-          >
-            <div class="label">
-              Other
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 19 19 5M5 5H19V19" />
-              </svg>
-            </div>
-            <h3>SmartPick starter</h3>
-            <p>An initial README for the SmartPick project.</p>
-            <small>-smartpick-ai</small>
-          </a>
+          </article>
         </div>
         <button id="clear" class="btn" hidden>Clear filters</button>
-        <details class="empty">
-          <summary>Empty repositories (7)</summary>
-          <a href="https://github.com/gantaNandini/ai-coaching-platform">
-            ai-coaching-platform
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/Resume-Analyzer">
-            Resume-Analyzer
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/jenkins-pipeline-demo1">
-            jenkins-pipeline-demo1
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/jenkins-pipeline-demo">
-            jenkins-pipeline-demo
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/employee-salary-detection">
-            employee-salary-detection
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/talk_frontend">
-            talk_frontend
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-          <a href="https://github.com/gantaNandini/Employee-salary-detection-">
-            Employee-salary-detection-
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
-          </a>
-        </details>
         <a class="textlink" href="https://github.com/gantaNandini?tab=repositories">
           Latest on GitHub
           <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19" /></svg>
@@ -781,7 +1604,7 @@
     </main>
     <footer class="wrap">
       <a href="index.html#home" class="brand">
-        <img src="favicon.svg?sky1" alt="" width="38" height="38" />
+        <img src="favicon.svg?tour2" alt="" width="38" height="38" />
         Nandini Ganta
       </a>
       <div class="inline">
