@@ -86,16 +86,6 @@ const walkthroughs = {
       "The React client sends a message to the FastAPI server, which requests a response from Groq and sends it back to the conversation.",
     slides: [["assets/screens/28-1.jpg", "Local chat interface before the first message."]],
   },
-  22: {
-    description:
-      "Explore the track list and the play, pause and navigation controls in the browser player.",
-    slides: [["assets/screens/22-1.jpg", "Music player layout and controls."]],
-  },
-  39: {
-    description:
-      "Use the page navigation to browse the skills and projects in my earlier HTML and CSS portfolio.",
-    slides: [["assets/screens/39-1.jpg", "Opening section of my first portfolio."]],
-  },
   37: {
     description:
       "The model combines years of experience with test and interview scores to estimate a salary in rupees. The example uses a local build trained on the repository data.",
