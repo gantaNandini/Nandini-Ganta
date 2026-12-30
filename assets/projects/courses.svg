@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 400" font-family="sans-serif"><defs><radialGradient id="g"><stop stop-color="#64e6d6"/><stop offset="1" stop-color="#121b34"/></radialGradient></defs><rect width="776" height="400" fill="url(#g)"/><rect x="85" y="60" width="600" height="280" rx="16" fill="#141f34" stroke="#7aa5bb"/>
+ <rect x="111" y="87" width="351" height="208" rx="8" fill="#20425c"/>
+ <path d="M115 266 246 135 347 237 411 173 462 224V295H115" fill="#33637c"/>
+ <circle cx="287" cy="189" r="42" fill="#132941" stroke="#7af5d4" stroke-width="3"/>
+ <path fill="#7af5d4" d="M277 169 307 189 277 209Z"/>
+ <path d="M116 315H455" stroke="#ffffff55" stroke-width="6"/><path d="M116 315H296" stroke="#7af5d4" stroke-width="6"/>
+ <text x="494" y="119" font-size="24" fill="white">Lessons</text><circle cx="505" cy="160" r="11" stroke="#64e6d6" fill="none"/><path d="M531 160h108" stroke="#bfd7ed" stroke-width="9" stroke-linecap="round"/><path d="M500 160l4 4 7-9" stroke="#64e6d6" stroke-width="3" fill="none"/><circle cx="505" cy="203" r="11" stroke="#64e6d6" fill="none"/><path d="M531 203h78" stroke="#bfd7ed" stroke-width="9" stroke-linecap="round"/><path d="M500 203l4 4 7-9" stroke="#64e6d6" stroke-width="3" fill="none"/><circle cx="505" cy="246" r="11" stroke="#64e6d6" fill="none"/><path d="M531 246h108" stroke="#bfd7ed" stroke-width="9" stroke-linecap="round"/><circle cx="505" cy="289" r="11" stroke="#64e6d6" fill="none"/><path d="M531 289h78" stroke="#bfd7ed" stroke-width="9" stroke-linecap="round"/></svg>
