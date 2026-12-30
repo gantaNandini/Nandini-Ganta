@@ -715,55 +715,13 @@ nav {
     transform: translateY(20px);
   }
 }
-.orbit {
+.portrait {
   margin: auto;
   width: clamp(124px, 18svh, 195px);
   aspect-ratio: 1;
-  position: relative;
-  border-radius: 50%;
-  padding: 5px;
-  background: #16122d;
-  box-shadow:
-    0 0 0 1px #ffd8daac,
-    0 0 60px #d888f14a;
-}
-.orbit img {
-  width: 100%;
-  height: 100%;
   object-fit: cover;
   object-position: top;
   border-radius: 50%;
-}
-.orbit i {
-  position: absolute;
-  inset: -10px;
-  border: 1px solid #e5c4ff52;
-  border-radius: 50%;
-  animation: orbit 24s linear infinite;
-}
-.orbit i:before,
-.orbit i:after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: -4px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #ffd4b7;
-  box-shadow: 0 0 18px 3px #ffb3989e;
-}
-.orbit i:after {
-  top: 7%;
-  left: 76%;
-  width: 5px;
-  height: 5px;
-  background: #c797ff;
-}
-@keyframes orbit {
-  to {
-    transform: rotate(360deg);
-  }
 }
 .hello {
   margin: clamp(26px, 4svh, 42px) 0 0;
@@ -1242,7 +1200,7 @@ aside i {
     font-size: 16px;
     margin: 23px 0 5px;
   }
-  .orbit {
+  .portrait {
     width: clamp(116px, 17svh, 155px);
   }
   .identity .btn,
